@@ -33,8 +33,8 @@ Al término de la ejecución, se realiza **exit()** si la navegación resulta po
 
 **_nav_ es el método que debe usarse siempre, salvo que se tenga una buena razón para no hacerlo.**
 
-### go`_`to | go ###
-Ambos métodos son iguales (_go_ llama a _go`_`to_), salvo por el hecho que _go`_`to_ es estático mientras que _go_ requiere objeto.  Mientras que a go`_`to debe indicársele destino, _go_ emplea el destino fijado mediante _setLocation()_.
+### go_to | go
+Ambos métodos son iguales (_go_ llama a _go_to_), salvo por el hecho que _go_to_ es estático mientras que _go_ requiere objeto.  Mientras que a go_to debe indicársele destino, _go_ emplea el destino fijado mediante _setLocation()_.
 
 Estos métodos realizan una navegación simple, y NO emplean token de página.  Asimismo, puede indicárseles navegar fuera de SSL/TLS.
 

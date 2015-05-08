@@ -18,6 +18,9 @@ Las llaves deben estar previamente firmadas por al menos el lider del proyecto, 
 
 ***¡¡Es obligatorio firmar cada commit y tag!!***
 
+ * [¿Cómo hago para ver las firmas?](http://mikegerwitz.com/papers/git-horror-story)
+ * [¿Por qué tanta paranoia?](http://mikegerwitz.com/papers/git-horror-story)
+
 ---
 
 ## Es importante seguir el Principio de Kerchoof

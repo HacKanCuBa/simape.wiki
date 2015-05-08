@@ -1,18 +1,28 @@
 # Codeando 
 
-Es menester seguir la siguiente guía a la hora de escribir código:
-http://framework.zend.com/manual/1.12/en/coding-standard.coding-style.html
+Es menester seguir la [guía de Zend](http://framework.zend.com/manual/1.12/en/coding-standard.coding-style.html) a la hora de escribir código.  
+Cualquier otra guía de buenas prácticas para escribir código, mientras se mantenga de manera uniforme, será aceptada.  
 
-Cualquier otra guía de buenas prácticas para escribir código,
-mientras se mantenga de manera uniforme, será aceptada.
+Tener en cuenta los [PHPDocumentor Tags](http://manual.phpdoc.org/HTMLSmartyConverter/HandS/phpDocumentor/tutorial_tags.pkg.html) **siempre**.  
 
-Tener en cuenta los PHPDocumentor Tags:
-http://manual.phpdoc.org/HTMLSmartyConverter/HandS/phpDocumentor/tutorial_tags.pkg.html
+## Trabajando colaborativamente
+
+Es importante llevar un registro del código que cada desarrollador escribe.  Implementar GIT resuelve la mayoría de las cuestiones, pero ¿cómo asegurar quién ha escrito qué?  GPG al rescate: GIT permite emplear una llave GPG para firmar cada *commit* y cada *tag*:  
+ * Para *commit*  
+   * `git commit --gpg-sign ...`  
+   * `git commit -S ...`  
+ * Para *tag*  
+   * `git tag -s ...`  
+
+Las llaves deben estar previamente firmadas por al menos el lider del proyecto, y se encuentran listadas en la sección de [contribuidores](https://github.com/HacKanCuBa/simape/wiki/Contribuidores).  
+
+***¡¡Es obligatorio firmar cada commit y tag!!***
 
 ---
 
-## Es importante seguir el Principio de Kerchoof: 
-<p align='center'>_A cryptosystem should be secure even if everything about the system, except the key, is public knowledge.</p>
+## Es importante seguir el Principio de Kerchoof
+A la hora de escribir código que impacte en la seguridad del sistema
+> A cryptosystem should be secure even if everything about the system, except the key, is public knowledge.
 
 ---
 
@@ -35,4 +45,4 @@ Para las clases (y traits) los seters y geters no deben hacer otra cosa que afec
 
 ### Otras 
 
-  * Leer esto respecto de pass-by-reference y el operador &: http://schlueters.de/blog/archives/125-Do-not-use-PHP-references.html
+  * Leer esto respecto de pass-by-reference y el operador &: http://schlueters.de/blog/archives/125-Do-not-use-PHP-references.html  
